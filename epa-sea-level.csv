@@ -1,0 +1,8 @@
+import urllib.request
+
+url = 'https://raw.githubusercontent.com/freeCodeCamp/boilerplate-sea-level-predictor/main/epa-sea-level.csv'
+filename = 'epa-sea-level.csv'
+
+# Downloads and saves the CSV into your working folder
+urllib.request.urlretrieve(url, filename)
+print(f"Successfully created {filename} in your workspace!")
